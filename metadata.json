@@ -1,0 +1,5 @@
+{
+  "name": "OptiWebP - AI Converter",
+  "description": "High-performance client-side Image to WebP converter with AI-powered semantic filenaming. Converts images instantly in your browser without server uploads, ensuring privacy and speed.",
+  "requestFramePermissions": []
+}
